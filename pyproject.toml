@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "evolutionary-agent-skills"
+version = "1.0.0"
+description = "Skill files as living organisms — evolutionary framework for agent skills"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+
+[project.scripts]
+evolve = "evolve:main"
